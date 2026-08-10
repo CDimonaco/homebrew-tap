@@ -1,28 +1,28 @@
 class Tokenpile < Formula
   desc "Track LLM token usage and cost per GitHub issue"
   homepage "https://github.com/cdimonaco/tokenpile"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.4.0/tokenpile_0.4.0_darwin_arm64.tar.gz"
-      sha256 "283c9ff69aff843bbc52df540b213020036660f8d40b74d834fd9a311e5450af"
+      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.5.0/tokenpile_0.5.0_darwin_arm64.tar.gz"
+      sha256 "a90c836757b95fbb4a3d1cfd029c4d1f48b8a0b5632227f61e311f294231b821"
     end
     on_intel do
-      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.4.0/tokenpile_0.4.0_darwin_amd64.tar.gz"
-      sha256 "99c9baa15536defb6690bbc51295b153c65dad23386fd5e34fb4f64cc7f385bc"
+      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.5.0/tokenpile_0.5.0_darwin_amd64.tar.gz"
+      sha256 "d5801f27aac668b3358d6aca5cbc1ca44cf1453e0ab56c933d4bfe552810f3cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.4.0/tokenpile_0.4.0_linux_arm64.tar.gz"
-      sha256 "e5aabc85777c18e228afb77a9180f461e436c22b0465fa18bee26981a0f5141b"
+      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.5.0/tokenpile_0.5.0_linux_arm64.tar.gz"
+      sha256 "1dd424949cd2c719ae9d34bd835f1413f55b9a915fa47b248907870ea336d201"
     end
     on_intel do
-      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.4.0/tokenpile_0.4.0_linux_amd64.tar.gz"
-      sha256 "cdeb29ef4c84c2c845e6364b305ba4dbaf8a4a7d87ba8262140613df75f2e9ac"
+      url "https://github.com/CDimonaco/tokenpile/releases/download/v0.5.0/tokenpile_0.5.0_linux_amd64.tar.gz"
+      sha256 "1ed37be7f208cf9a70e7e602037eda4c4cc6a63b06eb9485e7fb799ae6bd15be"
     end
   end
 
